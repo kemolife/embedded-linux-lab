@@ -1,20 +1,14 @@
-# Only linux/ belongs to this repository; notes and plans stay local
-/*
-!/.gitignore
-!/README.md
-!/linux/
-
 .DS_Store
 
 # downloaded or produced by the build
-linux/dl/
-linux/images/
-linux/*.log
+dl/
+images/
+*.log
 # headers copied from the toolchain and the kernel, for VS Code
-linux/sysroot/
-linux/kernel-headers/
+sysroot/
+kernel-headers/
 # absolute paths of one machine
-linux/.vscode/compile_commands.json
+.vscode/compile_commands.json
 
 # compiled programs and kernel module output
 *.o
@@ -25,7 +19,7 @@ linux/.vscode/compile_commands.json
 .*.cmd
 Module.symvers
 modules.order
-linux/mqtt-proto/publisher
-linux/mqtt-proto/subscriber
+mqtt-proto/publisher
+mqtt-proto/subscriber
 *.pb-c.c
 *.pb-c.h

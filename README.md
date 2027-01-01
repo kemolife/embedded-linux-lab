@@ -10,11 +10,11 @@ can_temp --CAN--> gateway --protobuf over MQTT--> mosquitto --> subscriber
 
 | Path | What is there |
 | --- | --- |
-| `linux/` | `Dockerfile`, Buildroot build, `run.sh` |
-| `linux/mqtt-proto/` | publisher, subscriber, `sensor.proto` |
-| `linux/hello-module/`, `linux/char-driver/` | kernel code |
-| `linux/can/` | SocketCAN sender and receivers |
-| `linux/gateway/` | CAN to MQTT gateway |
+| `Dockerfile`, `build.sh`, `run.sh` | Buildroot build and QEMU start |
+| `mqtt-proto/` | publisher, subscriber, `sensor.proto` |
+| `hello-module/`, `char-driver/` | kernel code |
+| `can/` | SocketCAN sender and receivers |
+| `gateway/` | CAN to MQTT gateway |
 
 ## Setup
 
@@ -23,7 +23,8 @@ You need OrbStack (or Docker) and QEMU (`brew install qemu`). The scripts use th
 These steps were collected after the work was done. A build from an empty machine has **not** been tested.
 
 ```sh
-cd linux
+git clone https://github.com/kemolife/embedded-linux-lab.git
+cd embedded-linux-lab
 mkdir -p dl
 curl -L -o dl/buildroot-2026.11.tar.xz https://buildroot.org/downloads/buildroot-2026.11.tar.xz
 docker build -t br-build .
