@@ -12,7 +12,3 @@ make
 mkdir -p /src/images
 cp output/images/Image output/images/rootfs.ext4 output/images/start-qemu.sh /src/images/ 2>/dev/null || cp output/images/Image output/images/rootfs.ext? /src/images/
 echo BUILD-OK
-
-gcc -o /src/mqtt-proto/subscriber /src/mqtt-proto/subscriber.c -lmosquitto -lprotobuf-c
-debugfs -d /work/buildroot-2026.11/output/images/rootfs.ext4 -w -R 'rm /usr/bin/subscriber' 2>/dev/null || true
-debugfs -d /work/buildroot-2026.11/output/images/rootfs.ext4 -w -R 'write /src/mqtt-proto/subscriber /usr/bin/subscriber'

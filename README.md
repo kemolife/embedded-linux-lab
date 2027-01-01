@@ -34,8 +34,6 @@ docker run --rm -v br-work:/work -v "$PWD":/src br-build sh /src/build.sh
 ./run.sh                # login: root, exit with: poweroff
 ```
 
-Known problem: the last lines of `build.sh` (after `BUILD-OK`) compile the subscriber with the container's own compiler and are expected to fail. The images are already copied at that point.
-
 `install.sh` does not build the gateway: run `./gateway/build.sh` with QEMU stopped.
 
 ## Gateway demo, inside QEMU
