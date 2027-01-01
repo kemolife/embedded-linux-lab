@@ -1,0 +1,8 @@
+syntax = "proto3";
+
+// The numbers (= 1, = 2, = 3) are what goes on the wire, not the names.
+message Reading {
+  string sensor      = 1;
+  float  temperature = 2;
+  uint32 seq         = 3;
+}
