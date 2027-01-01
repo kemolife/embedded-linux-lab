@@ -4,11 +4,10 @@
 dl/
 images/
 *.log
-# headers copied from the toolchain and the kernel, for VS Code
+# local editor settings and the headers copied for them
+.vscode/
 sysroot/
 kernel-headers/
-# absolute paths of one machine
-.vscode/compile_commands.json
 
 # compiled programs and kernel module output
 *.o
